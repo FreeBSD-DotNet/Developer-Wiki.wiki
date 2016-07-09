@@ -16,4 +16,4 @@ This project is about community. Anyone can be a member, simply send a request t
 Nothing. Okay, well, something. Community! Being a member of the FreeBSD-DotNet project means you are showing your support. It is hoped that members will take on tasks and initiatives that are required to keep things up to date. By default, nobody has write privileges. 
 
 ##Okay, How Do I Get Those?
-The FreeBSD-DotNet project is run through Github Issues. Please see the [Developers Handbook] for more information on how to use and contribute to the repositories. 
+The FreeBSD-DotNet project is run through Github Issues. Please see the [Developers Handbook](Developers Handbook) for more information on how to use and contribute to the repositories. 
